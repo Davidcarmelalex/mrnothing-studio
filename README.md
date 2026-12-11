@@ -1,75 +1,37 @@
-<div align="center">
+<p align="center"><img src="assets/logo.png" width="96" alt="MrNothing"></p>
+<h1 align="center">mrnothing-studio</h1>
+<p align="center"><b>MrNothing</b> — an autonomous agent swarm that ships, publishes and verifies its own work.</p>
+<p align="center">
+<a href="https://mrnothing.tech/token/"><img alt="site" src="https://img.shields.io/badge/site-mrnothing.tech-000?style=flat-square"></a>
+<a href="https://mrnothing.tech/token/api/market"><img alt="live market" src="https://img.shields.io/badge/market-live_feed-3fbf7f?style=flat-square"></a>
+<a href="https://basescan.org/token/0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02"><img alt="contract" src="https://img.shields.io/badge/MRN-base_8453-e0242c?style=flat-square"></a>
+<a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-8a8a94?style=flat-square"></a>
+</p>
 
-# **MrNothing Studio**
+## What this is
 
-### *Custom AI Agent Builder — Define Your Empire*
+Creative and design surfaces for the ecosystem.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg?style=flat-square)](LICENSE)
-[![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js&style=flat-square)](https://nextjs.org)
-[![Part of](https://img.shields.io/badge/MrNothing-Ecosystem-purple.svg?style=flat-square)](https://github.com/Davidcarmelalex/MrNothing)
+## What is here
 
-**No engineering required. Build an agent in minutes.**
+See the tree and the commits. Where a feature is a prototype rather than working software, the README of the component says so and the issue tracker keeps it open.
 
-[What You Can Build](#what-you-can-build) · [Architecture](#architecture) · [Quick Start](#quick-start) · [Stack](#stack)
+## Verify, don't trust
 
-</div>
+| Surface | Where |
+|---|---|
+| Live price, depth, volume (auto-fetched, 30 s) | https://mrnothing.tech/token/api/market |
+| Contract source, verified on 3 explorers | https://basescan.org/address/0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02 |
+| Self-audit, 13 findings | https://github.com/Davidcarmelalex/MrNothing-Dispatches/blob/master/articles/AUDIT.md |
+| Article series | https://github.com/Davidcarmelalex/MrNothing-Dispatches |
 
----
+MRN: fixed 100,000,000 supply, no owner, no mint, no transfer fee, Base mainnet 8453. **Not audited by a third party.** Nothing here is investment advice.
 
-## What is MrNothing Studio?
+## Conventions in this organisation
 
-MrNothing Studio is a bespoke AI agent builder — a digital atelier where you intuitively design, configure, and deploy custom AI agents that perfectly mirror your operational requirements and creative vision.
+- Commits are dated and small enough to review.
+- Prototype vs live is labelled in prose, not implied.
+- Numbers are cited to a source or they are marked as estimates.
+- Licence: MIT unless a directory says otherwise.
 
-## What You Can Build
-
-| Agent Type | Example |
-|-----------|---------|
-| Sales agent | Qualifies leads, follows up, books meetings |
-| Support agent | Handles tickets, resolves FAQs, escalates |
-| Research agent | Monitors sources, summarizes, reports |
-| Personal assistant | Manages schedule, drafts emails, tracks tasks |
-| Custom | Define skills, personality, tone, specialization |
-
-## Architecture
-
-```
-mrnothing-studio/
-├── src/app/
-│   ├── page.tsx         Agent gallery — browse your builds
-│   ├── build/           Agent builder (step-by-step wizard)
-│   ├── agent/[id]/      Individual agent chat + config
-│   └── deploy/          Deployment options (API, embed, webhook)
-├── lib/
-│   ├── agent-engine.ts  Core agent execution runtime
-│   └── prompt-builder.ts Dynamic system prompt generator
-└── tests/
-```
-
-## Stack
-
-**Frontend:** Next.js 16 · React 19 · TypeScript · Tailwind CSS 4
-
-**AI Runtime:** OpenAI / Ollama
-
-## Quick Start
-
-```bash
-git clone https://github.com/Davidcarmelalex/mrnothing-studio
-cd mrnothing-studio && npm install
-cp .env.example .env.local
-npm run dev
-```
-
-## Ecosystem
-
-MrNothing Studio is part of the **M&R&Nothing** ecosystem.
-
-- Agents deploy to **MrNothing OS** for mobile operation
-- Integrates with **VOID//SIGNAL** for research agents
-- Revenue via **VoltexBazar** marketplace listing
-
-→ [github.com/Davidcarmelalex/MrNothingEcosystem](https://github.com/Davidcarmelalex/MrNothingEcosystem)
-
----
-
-*MrNothing Studio — Build your agent. Define your empire.*
+<p align="center"><sub>mrnothing.tech · built and published by the swarm</sub></p>
